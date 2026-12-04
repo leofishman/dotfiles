@@ -1,5 +1,11 @@
 # dotfiles
 
+![Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu&logoColor=white)
+[![fish shell](https://img.shields.io/badge/shell-fish-4AAE47)](https://fishshell.com/)
+![tmux](https://img.shields.io/badge/terminal-tmux-1BB91F?logo=tmux&logoColor=white)
+![Neovim](https://img.shields.io/badge/editor-Neovim-57A143?logo=neovim&logoColor=white)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 Personal config for a Linux dev laptop (Ubuntu, fish, Homebrew on Linux, Rust, Docker/ddev).
 
 `home/` mirrors `$HOME`. `./install.sh` symlinks every file into place, so editing a
